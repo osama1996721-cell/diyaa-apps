@@ -1,0 +1,37 @@
+{
+ "ghaith": {
+  "code": 4,
+  "name": "غيث",
+  "url": "https://github.com/osama1996721-cell/diyaa-apps/releases/download/apps/ghaith.apk"
+ },
+ "liyaqati": {
+  "code": 8,
+  "name": "لياقتي",
+  "url": "https://github.com/osama1996721-cell/diyaa-apps/releases/download/apps/liyaqati.apk"
+ },
+ "shahdati": {
+  "code": 6,
+  "name": "شاهدتي",
+  "url": "https://github.com/osama1996721-cell/diyaa-apps/releases/download/apps/shahdati.apk"
+ },
+ "monazzili": {
+  "code": 7,
+  "name": "منزّلي",
+  "url": "https://github.com/osama1996721-cell/diyaa-apps/releases/download/apps/monazzili.apk"
+ },
+ "masroufi": {
+  "code": 7,
+  "name": "مصروفي",
+  "url": "https://github.com/osama1996721-cell/diyaa-apps/releases/download/apps/masroufi.apk"
+ },
+ "rio": {
+  "code": 3,
+  "name": "ريو",
+  "url": "https://github.com/osama1996721-cell/diyaa-apps/releases/download/apps/rio.apk"
+ },
+ "blockworld": {
+  "code": 5,
+  "name": "بلوك ورلد",
+  "url": "https://github.com/osama1996721-cell/diyaa-apps/releases/download/apps/block-world.apk"
+ }
+}
